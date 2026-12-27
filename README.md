@@ -11,7 +11,7 @@ Polyphonic VST3 synthesizer for Windows. Four waveforms, ADSR envelope, low-pass
 
 `C++` `JUCE` `CMake` `Figma` · Functional
 
-### [Barline](https://github.com/GeovaneCFilho/Barline-Stems-Organizer)
+### [Barline](https://github.com/GeovaneCFilho/Barline)
 FL Studio mix preparation app for Windows. Names, colors and routes channels to mixer buses by category.
 
 `C++` `JUCE` `CMake` `Figma` · In development
