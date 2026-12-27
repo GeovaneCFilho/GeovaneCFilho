@@ -21,4 +21,4 @@ FL Studio mix preparation app for Windows. Names, colors and routes channels to 
 - **Product:** concept, scope, technical specification
 - **Interface:** screens and custom controls designed in Figma
 - **Audio:** synthesis, plugin formats, production in FL Studio
-- **Development:** AI-generated C++, directed and tested in the DAW
+- **Development:** C++ / JUCE with an AI-assisted workflow, tested in the DAW
